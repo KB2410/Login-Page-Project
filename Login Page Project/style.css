@@ -1,0 +1,19 @@
+input[type="submit"] {
+    background-color: #000200; /* Green */
+    border: none;
+    color: rgb(255, 255, 255);
+    padding: 2px 9px;
+    text-decoration: none;
+    display: inline-block;
+    font-size: px;
+    margin: 1px 2px;
+    cursor: pointer;
+    border-radius: 7px; /* Optional: Add rounded corners */
+  }
+  
+  input[type="submit"]:hover {
+    background-color: #ffffff; /* Darker Green on hover */
+  }
+
+  
+  
